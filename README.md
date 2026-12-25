@@ -51,4 +51,4 @@ See .github/CONTRIBUTING.md for contribution guidelines. Small improvements, bug
 
 This project is licensed under the MIT License. See LICENSE for details.
 
-Copyright © 2026 Freddie.
+Copyright © 2026 digitaldefensehq.
