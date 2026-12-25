@@ -1,5 +1,7 @@
 # GhostPixel
 
+<img src="assets/ghostpixel-logo.png" alt="GhostPixel logo" width="144">
+
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A tiny browser-based recon/workshop tool that checks whether an image URL loads from the client and reports host, dimensions, and load time. The app is a single static HTML page with minimal JS — ideal for workshops or quick client-side checks.
